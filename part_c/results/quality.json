@@ -1,0 +1,37 @@
+{
+  "NIFTY_50": {
+    "rows": 3437,
+    "first": "2012-01-03",
+    "last": "2025-12-31",
+    "duplicate_dates": 0,
+    "bad_ohlc": 0,
+    "zero_or_missing_volume": 283,
+    "abs_close_return_over_10pct": 1
+  },
+  "NIFTY_BANK": {
+    "rows": 3448,
+    "first": "2012-01-02",
+    "last": "2025-12-31",
+    "duplicate_dates": 0,
+    "bad_ohlc": 0,
+    "zero_or_missing_volume": 1421,
+    "abs_close_return_over_10pct": 2
+  },
+  "dates_only_nifty": [
+    "2025-02-01"
+  ],
+  "dates_only_bank": [
+    "2012-01-02",
+    "2012-05-21",
+    "2012-08-28",
+    "2013-01-01",
+    "2014-01-01",
+    "2014-02-17",
+    "2015-01-01",
+    "2015-04-15",
+    "2016-01-01",
+    "2016-08-12",
+    "2018-01-01",
+    "2019-01-01"
+  ]
+}
